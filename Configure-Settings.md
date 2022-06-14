@@ -1,0 +1,10 @@
+Most of the module settings can be found here. Proceed to specific tabs to learn what these settings do.
+
+- Search Paths
+- Search Filters
+- Search Algorithm
+- Randomizer
+- Pop-up
+- Permissions
+- Token HUD
+- Misc
