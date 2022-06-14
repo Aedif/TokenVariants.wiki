@@ -1,0 +1,3 @@
+Welcome to the Token Variant Art module's wiki!
+
+More to come soon...
