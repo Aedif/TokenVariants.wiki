@@ -34,11 +34,11 @@ The most precise matches will come earlier in the search results. A thing to not
 - ``Gragon.png``
 - ``Ron Dranae.jpg``
 
-# Limit
+### Limit
 
 Limits the number of results to this number. Fuzzy searches with a low enough **Percentage match** could in theory return ALL the images in your library. This setting is a way to limit the number of results returned to the most relevant. Staying between **25-100** should serve most people well and keep the responsiveness of the searches high (rendering thousands of images could have some performance impact).
 
-# Percentage match
+### Percentage match
 
 A rather vague value indicating how close of a match there should be between the search term and the image file name. A value of about 75%~ should be nough to capture most of the close matches, but if you want to adjust this value on the fly you can attach this slider to the '**Art Select**' via (TODO) setting.
 
