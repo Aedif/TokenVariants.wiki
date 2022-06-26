@@ -20,4 +20,8 @@ Token Variant Art draws a distinction between tokens being created by copy pasti
 
 ## Apply Token image to Portrait
 
-[Portrait](#portrait-image-on-actor-create) 
+[Portrait](#portrait-image-on-actor-create) randomization will cause both the Portrait and Token to have same images. However randomization specifically of the token will not update the portrait with the same image. This setting is a means to instruct the module to do so.
+
+## Different images for Portrait and Token
+
+TODO
