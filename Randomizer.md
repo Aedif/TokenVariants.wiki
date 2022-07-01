@@ -42,3 +42,23 @@ There is a catch depending on how you've setup [[Search Algorithm]] settings, th
 Once everything has been setup just right something like this will now be possible:
 
 ![random_sync](https://user-images.githubusercontent.com/7693704/156182483-aedba0c1-f1c4-4912-8686-77edc92c4616.gif)
+
+# Searches to be included in the randomizer
+
+As the name suggest these settings are to control what types of searches should be performed when randomization is enabled.
+
+## Name
+
+A search will be done using the Actor's or Token's full name.
+
+## Keywords
+
+Searches will be done on each word within the Actor's or Token's name. e.g. 'Red Dragon' will be split and separate searches performed on 'Red' and 'Dragon'
+
+## Shared
+
+Images **Shared** using the Token HUD will be included in the randomizer.
+
+# Disable for
+
+TODO
