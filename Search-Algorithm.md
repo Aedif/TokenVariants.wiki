@@ -1,6 +1,45 @@
-Allows to change the search algorithm used by the module. By default the module will only return images that fully contain the Token/Actor name ([exact search](#exact)), but you can also enable approximate searches ([fuzzy search](##fuzzy-fusejs)) and configure the acceptable percentage match.
+![Search Algorithm Settings](https://user-images.githubusercontent.com/7693704/180569317-2ed99a9f-32ca-4430-8989-d5fdca5930ff.png)
 
-!["Search Algorithm Settings"](https://github.com/Aedif/TokenVariants/blob/master/docs/algorithms.png?raw=true)
+## Search by Keyword
+
+Without this setting enabled searches performed by the module will be returned as a single result set using the full name of the acotor/token:
+
+![image](https://user-images.githubusercontent.com/7693704/180569833-25fbed88-908f-4ae5-a465-31d760d268d3.png)
+
+Enabling this setting will make the module perform multiple separate searches, using the full name, as well as the individual words within the name.
+
+e.g. 'Giant Spider' will be returned as 3 searches:
+- Giant Spider
+- Spider
+- Giant
+
+![image](https://user-images.githubusercontent.com/7693704/180570190-fc09abf4-7632-4d0d-91b2-78b2270e9763.png)
+
+Images found in the previous searches will not be included in the follow-up searches.
+
+## Excluded Keywords
+
+Here you can define a list of keywords that will be removed from **Keyword** searches. For example adjectives such as colours Red, Blue, Green, etc. might not return useful results and you may wish for them to not have searches performed on them.
+
+## Match name to folder
+
+When enabled the module will match searches against the full image path. 
+
+With the setting disabled a search for a '**Dragon**' would only match 2 of the following images:
+
+- tokens/monsters/AncientRedDragon.jpg => AncientRed**Dragon**
+- tokens/dragons/ancient_red.jpg => ancient_red
+- tokens/dragons/MalformedDragon.webp => Malformed**Dragon**
+
+With the setting enabled the search for a '**Dragon**' would now match all 3 as the module will consider the folder names as well:
+
+- tokens/monsters/AncientRed**Dragon**.jpg
+- tokens/**dragon**s/ancient_red.jpg
+- tokens/**dragon**s/MalformedDragon.webp
+
+# Search Algorithm
+
+Allows to change the search algorithm used by the module. By default the module will only return images that fully contain the Token/Actor name ([exact search](#exact)), but you can also enable approximate searches ([fuzzy search](##fuzzy-fusejs)) and configure the acceptable percentage match.
 
 ## Exact
 
