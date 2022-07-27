@@ -8,15 +8,15 @@ Ticking these checkboxes will enable randomization.
 
 ## Portrait image on Actor Create
 
-Portrait/Actor sheet image will be randomized when the Actor is first created. **PORTRAIT** ([[Search Filters]]) type search will be performed and an image randomly selected from it.
+Portrait/Actor sheet image will be randomized when the Actor is first created. **Portrait** ([[Search Filters]]) type search will be performed and an image randomly selected from it.
 
 ## Token image on Token Create
 
-Token image will be randomized when a token is dragged on the canvas or created through a macro or some other automated means. **TOKEN** ([[Search Filters]]) type search will be performed and an image randomly selected from it.
+Token image will be randomized when a token is dragged on the canvas or created through a macro or some other automated means. **Token** ([[Search Filters]]) type search will be performed and an image randomly selected from it.
 
 ## Token image on Token copy+paste
 
-Token Variant Art draws a distinction between tokens being created by copy pasting (Cmd+C -> Cmd+V) and all other means of creating a token. This setting will specifically randomize token images only when the token is being created via copy pasting. **TOKEN** ([[Search Filters]]) type search will be performed and an image randomly selected from it.
+Token Variant Art draws a distinction between tokens being created by copy pasting (Ctrl+C -> Ctrl+V) and all other means of creating a token. This setting will specifically randomize token images only when the token is being created via copy pasting. **Token** ([[Search Filters]]) type search will be performed and an image randomly selected from it.
 
 ## Apply Token image to Portrait
 
@@ -61,4 +61,29 @@ Images **Shared** using the Token HUD will be included in the randomizer.
 
 # Disable for
 
-TODO
+Checking any of the boxes under [Randomize](#randomize) will enable randomization for all Token and/or Actors. These settings allow to fine tune this by disabling it under certain conditions.
+
+![Token Configuration](https://user-images.githubusercontent.com/7693704/181270602-f664fabd-aa86-45dc-bfc4-ac6febd0483c.png)
+
+
+## Tokens with Represented Actor
+
+Disables randomization for any token that has a represented actor under Token Configuration. Field \[1\] in the image above.
+
+## Tokens with Linked Actor Data
+
+Disables randomization for any token that is linked to their Actor. Field \[2\] in the image above.
+
+## Actor Types
+
+This section here will contain all actor types supported by the game system you're running this module with. e.g. for DnD5e it will contain:
+
+- Player Character
+- Non-Player Character
+- Vehicle
+
+Selecting any of these checkboxes will disable randomization for any Actor of that corresponding type.
+
+## Show Art Select pop-up if randomization is disabled
+
+Enabling randomization will disable pop-ups unless this setting is enabled.
