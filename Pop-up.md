@@ -6,7 +6,7 @@ Here you can configure when and how automatic Art Select pop-ups will shown to y
 
 When enabled two separate pop-ups will be displayed upon Actor/Token creation, first to select the Portrait art and second to select the Token art.
 
-## Disable propt between Portrait and Token art select
+## Disable prompt between Portrait and Token art select
 
 Will disable the prompt that is usually shown when [Display separate pop-ups for Portrait and Token](#display-separate-pop-ups-for-portrait-and-token) is enabled which prompts you on whether you'd like to apply the Portrait image you just selected to the Token as well.
 
