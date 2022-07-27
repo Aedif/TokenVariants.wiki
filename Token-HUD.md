@@ -31,7 +31,7 @@ By default hovering on an image on the Token HUD will show it's file name:
 ![Hover Show Name](https://user-images.githubusercontent.com/7693704/181308285-c45c9208-61b1-43e8-be69-8a85e2a05c26.png)
 
 
-Enabling this setting will instead show the full path instead:
+After enabling this setting the full path will be shown instead:
 
 ![image](https://user-images.githubusercontent.com/7693704/181308521-f3e3d6f8-e858-47ef-89f4-bedd9a676016.png)
 
