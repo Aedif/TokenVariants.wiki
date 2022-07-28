@@ -11,6 +11,7 @@ Examples of module features
 Settings
 
 - [[Configure Settings]]
+- [[Forge Asset Library Paths]]
 - [[Token HUD Client Settings]]
 - [[Compendium Mapper]]
 - [[Import/Export]]
