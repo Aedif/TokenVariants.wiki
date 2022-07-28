@@ -1,12 +1,16 @@
 Welcome to the Token Variant Art module's wiki!
 
-Examples of module features
+Module features
 
 - [[Art Select]]
-- [[Token HUD button]]
-- [[Randomizer in action]]
-- [[Pop-ups]]
+- [[Token HUD Button]]
+- [[Image Randomizer]]
+- [[Active Effect Configurations]]
+- [[Image change on entering combat]]
+- [[Image Configurations]]
 - [[Overlays]]
+- [[Automatic Pop-ups]]
+- [[Compendium Mapper]]
 
 Settings
 
