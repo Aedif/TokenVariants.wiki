@@ -1,4 +1,4 @@
-Auto-updates or queues up 'Art Select' windows for all documents within a compendium.
+Auto-updates or queues up [[Art Select]] windows for all documents within a compendium.
 
 Currently supported documents: Actor, Item, Macro, (and partially: Cards, JournalEntry, RollTable)
 
