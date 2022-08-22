@@ -8,7 +8,7 @@ Source is forced into **forgevtt** and will not accept any others. This setting 
 
 ## API Secret Key
 
-If you wish these paths to be searchable by other users you will need to provide an API Key which can be generated via Forge's [API Key Manager](https://forge-vtt.com/account#api). This key will grant other user access to your Assets Library.
+If you wish these paths to be searchable by other users you will need to provide an API Key which can be generated via Forge's [API Key Manager](https://forge-vtt.com/account#api). This key will grant other users access to your Assets Library.
 
 ## Source, Path, Category, Cache
 
@@ -16,4 +16,4 @@ Checkout [[Search Paths]] setting for details about how these should be be confi
 
 ## Share
 
-This is an additional option which cannot be found under [[Search Paths]]. This toggle allows you to control which folders are accessible to just you or all the other users as well. 
+This is an additional option which cannot be found under [[Search Paths]]. This toggle allows you to control which folders are accessible only to you or all the other players as well. 
