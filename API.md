@@ -51,7 +51,7 @@ Parameters:
   - \{Actor\} [options.actor] Used to retrieve 'shared' images from if enabled in the Randomizer Settings
   - \{Function[]\} [options.callback] Function to be called with the random image
   - \{object\} [options.searchOptions] See [searchOptions](#object-searchoptions)
-  - \{object\} [options.randomizerOptions] Override randomizer settings (these take precedence over **searchOptions**). See [Randomizer Settings](#randomizer-settings)
+  - \{object\} [options.randomizerOptions] Override randomizer settings (these take precedence over **searchOptions**). See [[Randomizer]]
   - \{Boolean\} [options.randomizerOptions.tokenName] Should a full name search be performed
   - \{Boolean\} [options.randomizerOptions.keywords] Should a keyword search be performed
   - \{Boolean\} [options.randomizerOptions.shared] Should shared images be included in the search
@@ -79,15 +79,15 @@ e.g.
 
 ### \{object\} searchOptions
 
-- \{Boolean\}[searchOptions.keywordSearch] See [Search by Keyword](#search-by-keyword)
-- \{Array\<string\>\}[searchOptions.excludedKeywords] See [Excluded Keywords](#excluded-keywords)
-- \{Boolean\}[searchOptions.runSearchOnPath] See [Match name to folder](#match-name-to-folder)
+- \{Boolean\}[searchOptions.keywordSearch] See [[ Search By Keyword | Search Algorithm#search-by-keyword ]]
+- \{Array\<string\>\}[searchOptions.excludedKeywords] See [[ Excluded Keywords | Search Algorithm#excluded-keywords]]
+- \{Boolean\}[searchOptions.runSearchOnPath] See [[ Match name to folder | Search Algorithm#match-name-to-folder ]]
 - \{object\}[searchOptions.algorithm] See [algorithm](#object-algorithm)
 - \{object\}[searchOptions.searchFilters] See [searchFilters](#object-searchfilters)
 
 # \{object\} algorithm
 
-See [Search Algorithm Settings](#search-algorithm-settings)
+See [[ Algorithm settings | Search Algorithm#search-algorithm ]]
 
 - \{Boolean\}[algorithm.exact] Exact type search
 - \{Boolean\}[algorithm.fuzzy] Fuzzy type search
@@ -97,7 +97,7 @@ See [Search Algorithm Settings](#search-algorithm-settings)
 
 # \{object\} searchFilters
 
-See [Search Filter Settings](#search-filter-settings)
+See [[ Search Filter settings | Search Filters ]]
 
 - \{String\} [searchFilters.portraitFilterInclude]
 - \{String\} [searchFilters.portraitFilterExclude]
