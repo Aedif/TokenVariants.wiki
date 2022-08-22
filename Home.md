@@ -8,6 +8,7 @@ Module features
 - [[Active Effect Configurations]]
 - [[Image change on entering combat]]
 - [[Image Configurations]]
+- [[User Specific Image]]
 - [[Overlays]]
 - [[Automatic Pop-ups]]
 - [[Compendium Mapper]]
