@@ -19,3 +19,7 @@ Settings
 - [[Token HUD Client Settings]]
 - [[Compendium Mapper]]
 - [[Import/Export]]
+
+Other
+
+- [[API]]
