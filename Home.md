@@ -21,6 +21,9 @@ Settings
 - [[Compendium Mapper]]
 - [[Import/Export]]
 
+Controls
+- [[Keybindings]]
+
 Other
 
 - [[API]]
