@@ -22,7 +22,7 @@ Settings
 - [[Import/Export]]
 
 Controls
-- [[Keybindings]] (Unfinished)
+- [[Keybindings]]
 
 Other
 
