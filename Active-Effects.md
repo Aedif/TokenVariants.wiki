@@ -8,7 +8,7 @@ When enabled configurations mapped to Active Effects will stack on top instead o
 
 ## Global Effect Configuration
 
-Any configuration mapped to an active effect here will be applied to ALL tokens. Mapping defined under the same name for a specific token/actor will override the global ones.
+Any [[configuration|Active-Effect-Configurations]] mapped to an active effect here will be applied to ALL tokens. Mapping defined under the same name for a specific token/actor will override the global ones.
 
 ## Disable ALL Token Effect Icons
 
