@@ -39,7 +39,7 @@ With the setting enabled the search for a '**Dragon**' would now match all 3 as 
 
 # Search Algorithm
 
-Allows to change the search algorithm used by the module. By default the module will only return images that fully contain the Token/Actor name ([exact search](#exact)), but you can also enable approximate searches ([fuzzy search](##fuzzy-fusejs)) and configure the acceptable percentage match.
+Allows to change the search algorithm used by the module. By default the module will use approximate searches ([fuzzy search](##fuzzy-fusejs)), but can also be configured to perform [exact searches](#exact) which will only accept images that fully contain the Token/Actor name.
 
 ## Exact
 
