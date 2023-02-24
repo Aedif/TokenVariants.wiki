@@ -29,9 +29,18 @@ When held will trigger alternate behavious when ineracting with certain module e
 
 When held while a Token/s are selected on the canvas will trigger an opening of an [[Art-Select]] window with a category set as either 'Portrait', 'Token', or 'PortraitAndToken'.
 
-Window opened with Portrait category will update just the selected Token/s portrait.
-Window opened with Token category will update just the token image of the selected Token/s.
-Window opened with PotraitAndToken category will update both portrait and token of the selected Token/s.
+- Window opened with Portrait category will update just the selected Token/s portrait.
+- Window opened with Token category will update just the token image of the selected Token/s.
+- Window opened with PotraitAndToken category will update both portrait and token of the selected Token/s.
 
-TODO
-[Video]()
+[Video](https://user-images.githubusercontent.com/7693704/221273625-f9d362df-bf8b-43fc-afd8-170596fca0fe.mp4)
+
+## Open Global Effect Configuration
+- Default keybinding: `Shift+G`
+
+A shortcut for opening up the [Global Effect Configuration](https://github.com/Aedif/TokenVariants/wiki/Active-Effects#global-effect-configuration) setting.
+
+## Compendium Mapper
+- Default keybinding: `Shift+M`
+
+A shortcut for opening up the [[Compendium-Mapper]] setting.
