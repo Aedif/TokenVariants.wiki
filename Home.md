@@ -3,7 +3,7 @@ Welcome to the Token Variant Art module's wiki!
 Module features
 
 - [[Art Select]]
-- [[Token HUD Button]]
+- [[Token HUD Button]] (Unfinished)
 - [[Image Randomizer]]
 - [[Active Effect Configurations]]
 - [[Image change on entering combat]]
