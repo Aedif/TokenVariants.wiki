@@ -2,7 +2,7 @@ Welcome to the Token Variant Art module's wiki!
 
 Module features
 
-- [[Art Select]] (Unfinished)
+- [[Art Select]]
 - [[Token HUD Button]]
 - [[Image Randomizer]]
 - [[Active Effect Configurations]]
