@@ -12,6 +12,7 @@ Module features
 - [[Overlays]]
 - [[Automatic Pop-ups]]
 - [[Compendium Mapper]]
+- [[Templates]]
 
 Settings
 
