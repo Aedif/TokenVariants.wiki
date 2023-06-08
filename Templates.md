@@ -26,3 +26,15 @@ Same as `Health State Text Overlay` except also requiring the Token actor to hav
 
 <img src="https://github.com/Aedif/TokenVariants/assets/7693704/f62b111c-3d9c-4cd8-9c27-f5b13e09fea2" width="500">
 
+# Fancy Nameplate
+
+Displays a curved red nameplate underneath the token.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/12510686-2f72-44b3-8a1d-e6cc7fbb00c6" width="500">
+
+# Info Box #1
+
+Displays information about the token/actor when hovering over or controlling them. This box will adjust to canvas zoom.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/b50f3ca6-e0c3-4ce0-b498-ddd00edcbdca" width="600">
+
