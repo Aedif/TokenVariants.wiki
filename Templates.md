@@ -38,8 +38,27 @@ Displays information about the token/actor when hovering over or controlling the
 
 <img src="https://github.com/Aedif/TokenVariants/assets/7693704/b50f3ca6-e0c3-4ce0-b498-ddd00edcbdca" width="600">
 
+# Info Box #2
+
+Displays information about the token/actor when hovering over or controlling them. This box will adjust to canvas zoom.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/81988600-5153-4d29-acb0-2c62111bed14" width="600">
+
+# Info Box #3
+
+Displays information about the token/actor when hovering over or controlling them. This box will adjust to canvas zoom.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/794625b9-9e1d-4322-9265-fc295f02ca2b" width="600">
+
+
 # Facing Direction
 
 Displays an arrow in the top-left corner of the token showing the direction it is facing.
 
 <img src="https://github.com/Aedif/TokenVariants/assets/7693704/2213caf5-6d49-4413-ab5f-83901ffbc8e6" width="500">
+
+# Combat Markers
+
+Displays rotating markers for tokens in combat. Green if it is that tokens turn, and orange if it's turn is next.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/cf743237-e0e6-4a6f-8b4a-710c92ee7b36" width="500">
