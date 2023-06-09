@@ -38,3 +38,8 @@ Displays information about the token/actor when hovering over or controlling the
 
 <img src="https://github.com/Aedif/TokenVariants/assets/7693704/b50f3ca6-e0c3-4ce0-b498-ddd00edcbdca" width="600">
 
+# Facing Direction
+
+Displays an arrow in the top-left corner of the token showing the direction it is facing.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/2213caf5-6d49-4413-ab5f-83901ffbc8e6" width="500">
