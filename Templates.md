@@ -62,3 +62,9 @@ Displays an arrow in the top-left corner of the token showing the direction it i
 Displays rotating markers for tokens in combat. Green if it is that tokens turn, and orange if it's turn is next.
 
 <img src="https://github.com/Aedif/TokenVariants/assets/7693704/cf743237-e0e6-4a6f-8b4a-710c92ee7b36" width="500">
+
+# Disposition Markers
+
+Displays circles underneath tokens coloured based on their disposition.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/5de47dc9-21ef-43a1-86db-b3f85eb8ddb1" width="500">
