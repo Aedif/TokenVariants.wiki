@@ -80,3 +80,11 @@ A recreation of the standard health bar using Overlays.
 A ring shaped health bar.
 
 <img src="https://github.com/Aedif/TokenVariants/assets/7693704/a339394f-489a-4436-9d4b-427c285d4f27" width="500">
+
+# Health Hearts
+
+Displays up to 10 hearts to the right of the token based on their current health. Each heart is representative of 10% of the health.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/1864d4ca-a2de-468d-872d-6d8c2847434a" width="500">
+
+
