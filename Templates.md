@@ -68,3 +68,15 @@ Displays rotating markers for tokens in combat. Green if it is that tokens turn,
 Displays circles underneath tokens coloured based on their disposition.
 
 <img src="https://github.com/Aedif/TokenVariants/assets/7693704/5de47dc9-21ef-43a1-86db-b3f85eb8ddb1" width="500">
+
+# Health Bar
+
+A recreation of the standard health bar using Overlays.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/d41894a0-7f40-4e91-a47a-bc10d6f198e6" width="500">
+
+# Health Ring
+
+A ring shaped health bar.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/a339394f-489a-4436-9d4b-427c285d4f27" width="500">
