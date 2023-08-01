@@ -87,4 +87,14 @@ Displays up to 10 hearts to the right of the token based on their current health
 
 <img src="https://github.com/Aedif/TokenVariants/assets/7693704/1864d4ca-a2de-468d-872d-6d8c2847434a" width="500">
 
+# Health Circles
 
+Displays up to 10 circles to the right of the token based on their current health. Each circle is representative of 10% of the health.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/c42bdbc0-c57b-4367-8207-3e2e4273094f" width="500">
+
+# Health Squares
+
+Displays up to 10 squares to the right of the token based on their current health. Each square is representative of 10% of the health.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/689cd23a-0e4a-4d9a-aaa2-bf88b169ede8" width="500">
