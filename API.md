@@ -115,13 +115,13 @@ When called will trigger the refresh of the image cache.
 
 e.g. ``game.modules.get('token-variants').api.cacheImages()``
 
-## **TVA_CONFIG**
+# **TVA_CONFIG**
 
 Object containing currently active settings
 
 e.g. ``game.modules.get('token-variants').api.TVA_CONFIG``
 
-## assignUserSpecificImage(token, img, options)
+# assignUserSpecificImage(token, img, options)
 
 Assign a token image to be displayed to specific users.
 
@@ -133,7 +133,7 @@ Parameters:
   - \{String|String[]\} [userName] name of the user that the image is to be displayed to
   - \{String|String[]\} [userId] id of the user that the image is to be displayed to
 
-## assignUserSpecificImageToSelected(img, options)
+# assignUserSpecificImageToSelected(img, options)
 
 Calls assignUserSpecificImage(...) passing in all currently selected tokens.
 
@@ -144,7 +144,7 @@ Parameters:
   - \{String|String[]\} [userName] name of the user that the image is to be displayed to
   - \{String|String[]\} [userId] id of the user that the image is to be displayed to
 
-## unassignUserSpecificImage(token, options)
+# unassignUserSpecificImage(token, options)
 
 Un-assign a token image set via assignUserSpecificImage(...)
 
@@ -155,7 +155,7 @@ Parameters:
   - \{String|String[]\} [userName] name of the user that the image is to be removed for
   - \{String|String[]\} [userId] id of the user that the image is to be removed for
 
-## unassignUserSpecificImageFromSelected(options)
+# unassignUserSpecificImageFromSelected(options)
 
 Calls unassignUserSpecificImage(...) passing in all currently selected tokens.
 
