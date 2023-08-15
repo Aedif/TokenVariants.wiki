@@ -120,3 +120,47 @@ e.g. ``game.modules.get('token-variants').api.cacheImages()``
 Object containing currently active settings
 
 e.g. ``game.modules.get('token-variants').api.TVA_CONFIG``
+
+## assignUserSpecificImage(token, img, options)
+
+Assign a token image to be displayed to specific users.
+
+Parameters:
+
+- **\{Token\}** **token** token the image is to be applied to
+- **\{String\}** **img** image to be displayed, if no image is provided unassignUserSpecificImage(...) will be called
+- **\{object\}** Options
+  - \{String|String[]\} [userName] name of the user that the image is to be displayed to
+  - \{String|String[]\} [userId] id of the user that the image is to be displayed to
+
+## assignUserSpecificImageToSelected(img, options)
+
+Calls assignUserSpecificImage(...) passing in all currently selected tokens.
+
+Parameters:
+
+- **\{String\}** **img** image to be displayed
+- **\{object\}** Options
+  - \{String|String[]\} [userName] name of the user that the image is to be displayed to
+  - \{String|String[]\} [userId] id of the user that the image is to be displayed to
+
+## unassignUserSpecificImage(token, options)
+
+Un-assign a token image set via assignUserSpecificImage(...)
+
+Parameters:
+
+- **\{Token\}** **token** token the image is to be removed from
+- **\{object\}** Options
+  - \{String|String[]\} [userName] name of the user that the image is to be removed for
+  - \{String|String[]\} [userId] id of the user that the image is to be removed for
+
+## unassignUserSpecificImageFromSelected(options)
+
+Calls unassignUserSpecificImage(...) passing in all currently selected tokens.
+
+Parameters:
+
+- **\{object\}** Options
+  - \{String|String[]\} [userName] name of the user that the image is to be removed for
+  - \{String|String[]\} [userId] id of the user that the image is to be removed for
