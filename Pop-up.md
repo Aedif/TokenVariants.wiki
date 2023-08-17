@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/7693704/181272512-c8598f0e-3ccc-48cb-910f-dc77f8449509.png)
 
-Here you can configure when and how automatic Art Select pop-ups will shown to you.
+Here you can configure when and how automatic Art Select pop-ups will be shown.
 
 ## Display separate pop-ups for Portrait and Token
 
