@@ -26,6 +26,6 @@ as well as 3 different events under which the module triggers automatic pop-ups:
 
 - On Actor Create
 - On Token Create
-- On Token Copy+Pase
+- On Token Copy+Paste
 
 Enabling any of these check boxes will disable automatic pop-ups for those actors or particular events.
