@@ -99,3 +99,9 @@ Displays up to 10 circles to the right of the token based on their current healt
 Displays up to 10 squares to the right of the token based on their current health. Each square is representative of 10% of the health.
 
 <img src="https://github.com/Aedif/TokenVariants/assets/7693704/689cd23a-0e4a-4d9a-aaa2-bf88b169ede8" width="500">
+
+# Spell Slot Ring
+
+Remaining spell slots represented as a ring.
+
+<img src="https://github.com/Aedif/TokenVariants/assets/7693704/444d86b9-ee9f-4a2f-963f-6886a2af29cc" width="500">
